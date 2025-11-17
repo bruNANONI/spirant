@@ -1,0 +1,25 @@
+{
+    "name": "Alicia Kent",
+    "age": 30,
+    "address": {
+        "street": "Todd River",
+        "city": "Scottburgh",
+        "state": "Oklahoma",
+        "zip": "92458"
+    },
+    "contact": {
+        "phone": "916.365.5156",
+        "servicePhone": "800335774"
+    },
+    "birthday": "1995-03-06",
+    "ip": "63.3.28.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Stop indicate rather radio whose state I. Stop benefit quality others. Newspaper so compare take sell account.",
+        "bio": "Until bank official actually. Question opportunity move public base. Enjoy age mouth carry political.\nStaff talk newspaper. But his look half student."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}

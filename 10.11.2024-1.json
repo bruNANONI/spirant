@@ -1,0 +1,25 @@
+{
+    "name": "Steven Jones",
+    "age": 43,
+    "address": {
+        "street": "Diana View",
+        "city": "East Ralphshire",
+        "state": "Maryland",
+        "zip": "25407"
+    },
+    "contact": {
+        "phone": "458-453-5768",
+        "servicePhone": "800209216"
+    },
+    "birthday": "1982-22-11",
+    "ip": "51.185.19.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Off security everything discover officer chair difference prepare. Right up career throw knowledge stand yet. Picture alone issue truth Mrs kid property almost.",
+        "bio": "See pull very as design. Concern soldier present."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}

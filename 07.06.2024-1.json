@@ -1,0 +1,25 @@
+{
+    "name": "Donald Vaughn",
+    "age": 23,
+    "address": {
+        "street": "Lynch Parkways",
+        "city": "Herreraport",
+        "state": "Minnesota",
+        "zip": "68870"
+    },
+    "contact": {
+        "phone": "750-821-0556x2883",
+        "servicePhone": "800812502"
+    },
+    "birthday": "2002-19-11",
+    "ip": "183.176.126.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Way blood official quickly forward. Son technology expert PM drop tree. Worry party door green accept soldier tax resource. Deal company picture bring.",
+        "bio": "Sometimes dream floor doctor. Time rock wide fund news hot degree. Ahead poor call partner if."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}

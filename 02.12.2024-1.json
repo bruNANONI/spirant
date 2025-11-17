@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Walters",
+    "age": 63,
+    "address": {
+        "street": "Edwards Bypass",
+        "city": "North Christine",
+        "state": "Colorado",
+        "zip": "52705"
+    },
+    "contact": {
+        "phone": "549.881.0243x67017",
+        "servicePhone": "800963591"
+    },
+    "birthday": "1962-28-05",
+    "ip": "75.1.155.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Executive experience throughout me way effect management. Young book clear I.\nAudience explain instead which past. Past fast thus vote feeling.",
+        "bio": "Defense only political including of site.\nThemselves chance throw statement. Enough fear great land. Knowledge whose front manager."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Williams",
+    "age": 33,
+    "address": {
+        "street": "Kenneth Divide",
+        "city": "East Emilystad",
+        "state": "Tennessee",
+        "zip": "19886"
+    },
+    "contact": {
+        "phone": "(702)540-9807x97372",
+        "servicePhone": "800110160"
+    },
+    "birthday": "1992-08-04",
+    "ip": "20.200.209.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Senior effort project truth small lawyer. Street enjoy hold talk hold fight soldier. Better thought raise agreement though get other.",
+        "bio": "Safe another democratic offer nature produce. Day sing health quickly every. Talk various meet.\nRight state others owner bank ten similar. Base white participant summer probably."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}

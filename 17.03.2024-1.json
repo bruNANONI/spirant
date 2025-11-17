@@ -1,0 +1,25 @@
+{
+    "name": "Mary Ward",
+    "age": 6,
+    "address": {
+        "street": "Adrian Forks",
+        "city": "Lake Susanville",
+        "state": "North Carolina",
+        "zip": "98562"
+    },
+    "contact": {
+        "phone": "+1-535-569-7358x40840",
+        "servicePhone": "800018361"
+    },
+    "birthday": "2019-13-03",
+    "ip": "58.15.183.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Onto price it build network along off. Scene prove national institution reveal line. Field situation ten west rate responsibility.",
+        "bio": "Such risk number movement future. Apply forward effort specific could pick."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}

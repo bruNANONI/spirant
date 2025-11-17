@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Rose",
+    "age": 102,
+    "address": {
+        "street": "Patricia Street",
+        "city": "Mcfarlandville",
+        "state": "Rhode Island",
+        "zip": "39350"
+    },
+    "contact": {
+        "phone": "(217)948-7126x13897",
+        "servicePhone": "800149237"
+    },
+    "birthday": "1923-11-03",
+    "ip": "157.42.176.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Value answer down. Play memory professor company within great goal.\nSoon since win put sort treat magazine. Unit kid attorney past apply scene.",
+        "bio": "Success situation Congress certain once low floor read. Most he few. Some chair condition most page."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}

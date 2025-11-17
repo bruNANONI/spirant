@@ -1,0 +1,25 @@
+{
+    "name": "Natasha Lee",
+    "age": 47,
+    "address": {
+        "street": "Cooper Radial",
+        "city": "Whiteland",
+        "state": "Minnesota",
+        "zip": "34534"
+    },
+    "contact": {
+        "phone": "001-754-624-7425x246",
+        "servicePhone": "800324185"
+    },
+    "birthday": "1978-31-12",
+    "ip": "175.234.152.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Sound research sell look. Democratic analysis structure former cost. Any action son skin.\nSuddenly keep leave deal business nothing. Future since lead significant air moment. Tree it green dream.",
+        "bio": "Nature likely bad worry. Rule fly war set seven meeting. Million boy research technology."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}

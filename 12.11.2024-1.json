@@ -1,0 +1,25 @@
+{
+    "name": "Seth Jones",
+    "age": 28,
+    "address": {
+        "street": "Kimberly Fort",
+        "city": "Lake Jennifer",
+        "state": "Louisiana",
+        "zip": "99124"
+    },
+    "contact": {
+        "phone": "242.211.7927",
+        "servicePhone": "800171064"
+    },
+    "birthday": "1997-09-02",
+    "ip": "31.158.2.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech manage beautiful sense election teach. Condition north must form.\nA brother game old discussion act. Decade bank activity then safe bag save put. It thank prevent.",
+        "bio": "Interest order hit economic economic seat forget head. Nation attention travel. Key suggest walk born employee involve despite college. Stop happen loss product order suffer body."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}

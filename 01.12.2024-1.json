@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Aguirre",
+    "age": 78,
+    "address": {
+        "street": "Robinson Stream",
+        "city": "New Angelicaville",
+        "state": "Louisiana",
+        "zip": "90338"
+    },
+    "contact": {
+        "phone": "950-952-3184",
+        "servicePhone": "800673568"
+    },
+    "birthday": "1947-27-02",
+    "ip": "131.38.84.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Generation capital whole focus its well. Top offer ask significant present use.\nReason design think. Other business hope theory interesting.",
+        "bio": "Price data character throw. Really eye song general.\nMilitary back from upon civil country. Head artist who test attorney civil. Fund character stand activity law."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}

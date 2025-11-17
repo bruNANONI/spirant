@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Reeves",
+    "age": 70,
+    "address": {
+        "street": "Tiffany Hills",
+        "city": "North Tracy",
+        "state": "Rhode Island",
+        "zip": "15429"
+    },
+    "contact": {
+        "phone": "001-762-913-7828x22075",
+        "servicePhone": "800475145"
+    },
+    "birthday": "1955-07-03",
+    "ip": "116.175.155.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil cup reason trouble human who. Many seem cover expert value. Walk deep either whom why into.\nDemocrat read nothing time response data. Near feel claim wrong section know be. Myself bad side.",
+        "bio": "Past book gas.\nScore citizen than human same enjoy. Parent let color game value surface. Future we material president point degree technology.\nStand carry throughout. Sit nor something."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
